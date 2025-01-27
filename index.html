@@ -1,0 +1,75 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nocturnal Image Menagerie</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .moon-case {
+      background-image: url('crescent_moon_holding_teacup_with_star-shaped_steam_rising.png');
+    }
+  </style>
+</head>
+<body>
+  <header class="constellation-header">
+    <h1>🌌 The Nocturnal Image Menagerie</h1>
+    <p>A twilight gallery for phantom images</p>
+  </header>
+
+  <main class="observatory-grid">
+    <section class="star-frame">
+      <h2>HTML Image Element</h2>
+      <img src="moon_whispering_to_mossy_stones.png" 
+           alt="Phantom image: Moon whispering to mossy stones"
+           class="celestial-portrait">
+      <div class="filename">moon_whispering_to_mossy_stones.png</div>
+    </section>
+
+    <section class="moon-case">
+      <h2>Inline CSS Background</h2>
+      <div class="image-pad"></div>
+      <div class="filename">crescent_moon_holding_teacup.png</div>
+    </section>
+
+    <section class="cloud-vault">
+      <h2>External CSS Background</h2>
+      <div class="nocturnal-window"></div>
+      <div class="filename">owl_playing_cello_in_rainstorm.png</div>
+    </section>
+
+    <section class="void-gate">
+      <h2>JavaScript Injection</h2>
+      <button onclick="summonStellarRabbit()" class="summon-btn">
+        Invoke Lagomorphic Luminary
+      </button>
+      <div id="rabbit-portal" class="dynamic-canvas"></div>
+      <div class="filename">stellar_rabbit_reading_ancient_scrolls.png</div>
+    </section>
+
+    <section class="star-spinner">
+      <h2>SVG Data URI</h2>
+      <div class="svg-container">
+        <svg data-filename="clockwork_jellyfish_pulsing_with_neon_light.png" 
+             xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+          <rect width="100" height="100" fill="#2d2d3a"/>
+          <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" 
+                fill="#a3a5c3" font-size="8">🔮 Clockwork Jellyfish</text>
+        </svg>
+      </div>
+      <div class="filename">clockwork_jellyfish_pulsing_with_neon_light.png</div>
+    </section>
+  </main>
+
+  <script>
+    function summonStellarRabbit() {
+      const portal = document.getElementById('rabbit-portal');
+      portal.innerHTML = `
+        <img src="stellar_rabbit_reading_ancient_scrolls.png"
+             alt="Stellar rabbit scholar"
+             class="celestial-portrait">
+      `;
+    }
+  </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
